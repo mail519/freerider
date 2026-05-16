@@ -1,0 +1,1 @@
+ALTER TABLE public.indstillinger ADD COLUMN IF NOT EXISTS hjem_adresse text, ADD COLUMN IF NOT EXISTS arbejde_adresse text;

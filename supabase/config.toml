@@ -1,0 +1,13 @@
+project_id = "ujwddihchshfqmitlmmy"
+
+[functions.parse-trip]
+verify_jwt = true
+
+[functions.admin-export]
+verify_jwt = false
+
+[functions.admin-user-action]
+verify_jwt = false
+
+[functions.admin-system-status]
+verify_jwt = false
